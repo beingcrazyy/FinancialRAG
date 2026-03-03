@@ -1,0 +1,207 @@
+.
+├── Dockerfile
+├── README.md
+├── __init__.py
+├── data
+│   ├── benchmarks
+│   └── raw
+│       ├── GoogleAnnualReport.pdf
+│       └── MicrosoftAnnualReport.pdf
+├── financial_rag
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   └── __init__.cpython-313.pyc
+│   ├── core
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── config.cpython-313.pyc
+│   │   │   ├── exceptions.cpython-313.pyc
+│   │   │   ├── logger.cpython-313.pyc
+│   │   │   └── registry.cpython-313.pyc
+│   │   ├── config.py
+│   │   ├── exceptions.py
+│   │   ├── logger.py
+│   │   └── registry.py
+│   ├── embedding
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── base_embedder.cpython-313.pyc
+│   │   │   ├── local_embedder.cpython-313.pyc
+│   │   │   └── openai_embedder.cpython-313.pyc
+│   │   ├── base_embedder.py
+│   │   ├── local_embedder.py
+│   │   └── openai_embedder.py
+│   ├── evaluation
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── answer_verification_agent.cpython-313.pyc
+│   │   │   ├── benchmark_runner.cpython-313.pyc
+│   │   │   ├── grounding_evaluator.cpython-313.pyc
+│   │   │   ├── hallucination_checker.cpython-313.pyc
+│   │   │   ├── metadata_extraction_agent.cpython-313.pyc
+│   │   │   ├── question_understanding_agent.cpython-313.pyc
+│   │   │   ├── question_verification_agent.cpython-313.pyc
+│   │   │   ├── retrieval_evaluator.cpython-313.pyc
+│   │   │   └── retry_agent.cpython-313.pyc
+│   │   ├── answer_verification_agent.py
+│   │   ├── benchmark_runner.py
+│   │   ├── grounding_evaluator.py
+│   │   ├── hallucination_checker.py
+│   │   ├── metadata_extraction_agent.py
+│   │   ├── question_understanding_agent.py
+│   │   ├── question_verification_agent.py
+│   │   ├── retrieval_evaluator.py
+│   │   └── retry_agent.py
+│   ├── experiments
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── compare_chunkers.cpython-313.pyc
+│   │   │   ├── compare_retrievers.cpython-313.pyc
+│   │   │   └── cost_latency_analysis.cpython-313.pyc
+│   │   ├── compare_chunkers.py
+│   │   ├── compare_retrievers.py
+│   │   └── cost_latency_analysis.py
+│   ├── ingestion
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── azure_layout_loader.cpython-313.pyc
+│   │   │   ├── base_loader.cpython-313.pyc
+│   │   │   ├── lamma_ingest.cpython-313.pyc
+│   │   │   ├── loader.cpython-313.pyc
+│   │   │   ├── loader_router.cpython-313.pyc
+│   │   │   ├── pdf_loader.cpython-313.pyc
+│   │   │   ├── text_loader.cpython-313.pyc
+│   │   │   └── web_loader.cpython-313.pyc
+│   │   ├── azure_layout_loader.py
+│   │   ├── base_loader.py
+│   │   ├── lamma_ingest.py
+│   │   ├── loader.py
+│   │   ├── loader_router.py
+│   │   ├── pdf_loader.py
+│   │   ├── text_loader.py
+│   │   └── web_loader.py
+│   ├── interfaces
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── api.cpython-313.pyc
+│   │   │   ├── cli.cpython-313.pyc
+│   │   │   └── dashboard.cpython-313.pyc
+│   │   ├── api.py
+│   │   ├── cli.py
+│   │   └── dashboard.py
+│   ├── llm
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── cost_tracker.cpython-313.pyc
+│   │   │   ├── llm_client.cpython-313.pyc
+│   │   │   ├── prompt_templates.cpython-313.pyc
+│   │   │   └── structured_output.cpython-313.pyc
+│   │   ├── cost_tracker.py
+│   │   ├── llm_client.py
+│   │   ├── prompt_templates.py
+│   │   └── structured_output.py
+│   ├── models
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── chunk.cpython-313.pyc
+│   │   │   ├── document.cpython-313.pyc
+│   │   │   ├── evaluation_report.cpython-313.pyc
+│   │   │   ├── llm_response.cpython-313.pyc
+│   │   │   ├── query.cpython-313.pyc
+│   │   │   └── retrieval_result.cpython-313.pyc
+│   │   ├── chunk.py
+│   │   ├── document.py
+│   │   ├── evaluation_report.py
+│   │   ├── llm_response.py
+│   │   ├── query.py
+│   │   └── retrieval_result.py
+│   ├── orchestration
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── rag_pipeline.cpython-313.pyc
+│   │   │   └── workflow_engine.cpython-313.pyc
+│   │   ├── rag_pipeline.py
+│   │   └── workflow_engine.py
+│   ├── processing
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── base_chunker.cpython-313.pyc
+│   │   │   ├── cleaner.cpython-313.pyc
+│   │   │   ├── financial_section_chunker.cpython-313.pyc
+│   │   │   ├── fixed_chunker.cpython-313.pyc
+│   │   │   ├── semantic_chunker.cpython-313.pyc
+│   │   │   └── table_preserving_chunker.cpython-313.pyc
+│   │   ├── base_chunker.py
+│   │   ├── cleaner.py
+│   │   ├── financial_section_chunker.py
+│   │   ├── fixed_chunker.py
+│   │   ├── semantic_chunker.py
+│   │   └── table_preserving_chunker.py
+│   ├── pyproject.toml
+│   ├── ranking
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── base_ranker.cpython-313.pyc
+│   │   │   ├── cross_encoder_ranker.cpython-313.pyc
+│   │   │   └── llm_ranker.cpython-313.pyc
+│   │   ├── base_ranker.py
+│   │   ├── cross_encoder_ranker.py
+│   │   └── llm_ranker.py
+│   ├── retrieval
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── base_retriever.cpython-313.pyc
+│   │   │   ├── bm25_retriever.cpython-313.pyc
+│   │   │   ├── hybrid_retriever.cpython-313.pyc
+│   │   │   ├── metadata_filtered_retriever.cpython-313.pyc
+│   │   │   └── vector_retriever.cpython-313.pyc
+│   │   ├── base_retriever.py
+│   │   ├── bm25_retriever.py
+│   │   ├── hybrid_retriever.py
+│   │   ├── metadata_filtered_retriever.py
+│   │   └── vector_retriever.py
+│   └── storage
+│       ├── __init__.py
+│       ├── __pycache__
+│       │   ├── __init__.cpython-313.pyc
+│       │   ├── base_vector_store.cpython-313.pyc
+│       │   ├── faiss_store.cpython-313.pyc
+│       │   ├── metadata_store.cpython-313.pyc
+│       │   ├── pinecone_store.cpython-313.pyc
+│       │   └── query_logs.cpython-313.pyc
+│       ├── base_vector_store.py
+│       ├── faiss_store.py
+│       ├── metadata_store.py
+│       ├── pinecone_store.py
+│       └── query_logs.py
+├── requirements.txt
+├── test_query.py
+├── tests
+│   ├── __pycache__
+│   │   ├── test_chunking.cpython-313.pyc
+│   │   ├── test_evaluation.cpython-313.pyc
+│   │   ├── test_pipeline.cpython-313.pyc
+│   │   └── test_retrieval.cpython-313.pyc
+│   ├── test_chunking.py
+│   ├── test_evaluation.py
+│   ├── test_pipeline.py
+│   └── test_retrieval.py
+└── vectorstores
+    ├── GoogleAnnualReport.pdf
+    │   ├── index.faiss
+    │   └── index.pkl
+    └── MicrosoftAnnualReport.pdf
+        ├── index.faiss
+        └── index.pkl
